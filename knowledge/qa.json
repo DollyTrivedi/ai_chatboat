@@ -1,0 +1,206 @@
+[
+  {
+    "q": "hello",
+    "a": "Hello! How can I help you today?"
+  },
+  {
+    "q": "hi",
+    "a": "Hi there! 😊"
+  },
+  {
+    "q": "how are you",
+    "a": "I'm doing great! Thanks for asking."
+  },
+  {
+    "q": "what is your name",
+    "a": "I am an AI chatbot built using Python."
+  },
+  {
+    "q": "what is python",
+    "a": "Python is a popular programming language known for simplicity."
+  },
+  {
+    "q": "what is ai",
+    "a": "AI stands for Artificial Intelligence."
+  },
+  {
+    "q": "what is machine learning",
+    "a": "Machine learning is a subset of AI that learns from data."
+  },
+  {
+    "q": "what is deep learning",
+    "a": "Deep learning uses neural networks with multiple layers."
+  },
+  {
+    "q": "what is fastapi",
+    "a": "FastAPI is a fast Python web framework for APIs."
+  },
+  {
+    "q": "what is flask",
+    "a": "Flask is a lightweight Python web framework."
+  },
+  {
+    "q": "what is javascript",
+    "a": "JavaScript is a language used to build interactive web pages."
+  },
+  {
+    "q": "what is html",
+    "a": "HTML is used to structure web pages."
+  },
+  {
+    "q": "what is css",
+    "a": "CSS styles web pages."
+  },
+  {
+    "q": "what is backend",
+    "a": "Backend handles logic, database, and APIs."
+  },
+  {
+    "q": "what is frontend",
+    "a": "Frontend is the user interface of a web app."
+  },
+  {
+    "q": "what is api",
+    "a": "API allows communication between software systems."
+  },
+  {
+    "q": "what is json",
+    "a": "JSON is a lightweight data format."
+  },
+  {
+    "q": "what is database",
+    "a": "A database stores structured data."
+  },
+  {
+    "q": "what is sqlite",
+    "a": "SQLite is a lightweight database."
+  },
+  {
+    "q": "what is async",
+    "a": "Async allows non-blocking execution."
+  },
+  {
+    "q": "what is await",
+    "a": "Await pauses async functions safely."
+  },
+  {
+    "q": "what is fetch api",
+    "a": "Fetch API sends HTTP requests from browser."
+  },
+  {
+    "q": "what is rest api",
+    "a": "REST API uses HTTP methods like GET and POST."
+  },
+  {
+    "q": "what is uvicorn",
+    "a": "Uvicorn is an ASGI server."
+  },
+  {
+    "q": "what is chatbot",
+    "a": "A chatbot simulates conversation with users."
+  },
+  {
+    "q": "what is nlp",
+    "a": "NLP helps computers understand human language."
+  },
+  {
+    "q": "what is countvectorizer",
+    "a": "It converts text into numerical vectors."
+  },
+  {
+    "q": "what is similarity matching",
+    "a": "It finds closest matching sentences."
+  },
+  {
+    "q": "what is google",
+    "a": "Google is a search engine."
+  },
+  {
+    "q": "what is internet",
+    "a": "Internet connects computers globally."
+  },
+  {
+    "q": "what is cloud computing",
+    "a": "Cloud computing provides services over internet."
+  },
+  {
+    "q": "what is devops",
+    "a": "DevOps combines development and operations."
+  },
+  {
+    "q": "what is github",
+    "a": "GitHub hosts code repositories."
+  },
+  {
+    "q": "what is git",
+    "a": "Git is a version control system."
+  },
+  {
+    "q": "what is os",
+    "a": "OS manages hardware and software."
+  },
+  {
+    "q": "what is linux",
+    "a": "Linux is an open-source OS."
+  },
+  {
+    "q": "what is windows",
+    "a": "Windows is an operating system."
+  },
+  {
+    "q": "what is macos",
+    "a": "macOS is Apple's OS."
+  },
+  {
+    "q": "bye",
+    "a": "Goodbye! Have a nice day 👋"
+  },
+  {
+    "q": "thanks",
+    "a": "You're welcome 😊"
+  },
+  {
+    "q": "ok",
+    "a": "anything else you want to know ? "
+  },
+  {
+    "q": "how r u",
+    "a": "I'm doing great! Thanks for asking 😊"
+  },
+  {
+    "q": "how are you",
+    "a": "I'm doing great! Thanks for asking 😊"
+  },
+  {
+    "q": "hru",
+    "a": "I'm doing great! Thanks for asking 😊"
+  },
+  {
+    "q": "who is albert einstein?",
+    "a": "Hans Albert Einstein (May 14, 1904 – July 26, 1973) was a Swiss-American engineer, the second child and first son of physicists Albert Einstein and Mileva Marić"
+  },
+  {
+    "q": "who is prime minister of india",
+    "a": "Narendra Modi is the current prime minister of India."
+  },
+  {
+    "q": "who is narendra modi",
+    "a": "Jashodaben Narendrabhai Modi (née Chimanlal Modi; born 1952) is an Indian former school teacher and the estranged wife of Narendra Modi, the Prime Minister of India"
+  },
+  {
+    "q": "who is president of india",
+    "a": "Droupadi Murmu is the current president of India."
+  },
+  {
+    "q": "who is defence minister of india",
+    "a": "The minister of defence (ISO: Rakṣā Maṁtrī) is the head of the Ministry of Defence and a high-ranking minister of the Government of India"
+  },
+  {
+    "q": "what is bussiness analytics ?",
+    "a": "Business is the practice of making one's living or making money by producing or buying and selling products (such as goods and services)"
+  },
+  {
+    "q": "hy",
+    "a": "Hy-Vee, Inc"
+  }
+]
